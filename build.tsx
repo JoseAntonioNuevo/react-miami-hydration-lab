@@ -1,4 +1,4 @@
-import { readFile, mkdir, writeFile } from 'node:fs/promises'
+import { copyFile, readFile, mkdir, writeFile } from 'node:fs/promises'
 import { build } from 'esbuild'
 import { renderToString } from 'react-dom/server'
 import { experiment } from './experiment'
@@ -23,4 +23,5 @@ const page = html
   .replace('<!--NOTICES-->', () => '<!--\n'+licenses.join('\n\n').replaceAll('--','- -')+'\n-->')
 await mkdir('dist',{recursive:true})
 await writeFile('dist/index.html',page)
+await copyFile('_headers','dist/_headers')
 console.log('Built dist/index.html ('+Math.round(Buffer.byteLength(page)/1024)+' KiB)')

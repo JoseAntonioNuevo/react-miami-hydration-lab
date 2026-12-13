@@ -12,7 +12,7 @@ Use Node.js 22+ with npm. In this directory, run `npm ci` and `npm run build`.
 Open `dist/index.html` directly or serve that file as the root document of a static host.
 Publish only `dist/`, never the parent directory. Scripts, styles, fonts, the illustration and license notices are inline. A host that blocks inline scripts or styles needs matching CSP hashes. No API, telemetry, cookies or runtime CDN is required.
 
-The production target in `wrangler.jsonc` is a standalone Cloudflare Worker serving static assets. Deployment is manual, not triggered by pushes. For a fork, change the Worker name, domain and canonical URL before deploying.
+The production target in `wrangler.jsonc` is a standalone Cloudflare Worker serving static assets. Keep `dist/_headers` in the deployment so the proxy does not inject Web Analytics into the experiment. Deployment is manual, not triggered by pushes. For a fork, change the Worker name, domain and canonical URL before deploying.
 
 ## Reproduce
 
