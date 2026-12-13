@@ -1,0 +1,33 @@
+<svg class="art" viewBox="0 0 420 285" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#97c4e7" opacity=".32"/></pattern>
+    <radialGradient id="halo"><stop stop-color="#3eddbe" stop-opacity=".23"/><stop offset="1" stop-color="#0b1926" stop-opacity="0"/></radialGradient>
+    <linearGradient id="slab" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#224659"/><stop offset="1" stop-color="#0a2135"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1=".1" x2="1" y2="1"><stop stop-color="#7af6c8"/><stop offset="1" stop-color="#42c4c1"/></linearGradient>
+    <path id="window" d="M-114-61h228q14 0 14 14v94q0 14-14 14h-228q-14 0-14-14v-94q0-14 14-14Z"/>
+  </defs>
+  <ellipse cx="219" cy="144" rx="202" ry="139" fill="url(#halo)"/>
+  <path fill="url(#dots)" d="M37 21h365v244H37z"/>
+  <g transform="translate(203,105) rotate(-12) skewX(14)">
+    <use href="#window" y="76" fill="#102339" stroke="#5687a9" stroke-width="1.4"/>
+    <use href="#window" y="69" fill="#173951" stroke="#90bce7" stroke-width="1.5"/>
+    <path d="M-103 115h55m14 0h12m15 0h63" stroke="#9ec9ff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-131-40v139M130-47V85" stroke="#79c5d7" stroke-dasharray="4 6"/>
+    <use href="#window" y="40" fill="#143442" stroke="#65d6c3" stroke-width="1.5"/>
+    <use href="#window" y="34" fill="url(#slab)" stroke="#81e6d3" stroke-width="1.4"/>
+    <path d="M-101 80h50m15 0h27m16 0h12" stroke="#66ebc6" stroke-width="4" stroke-linecap="round"/>
+    <use href="#window" y="6" fill="#329c94" stroke="#58ceb8" stroke-width="2"/>
+    <use href="#window" fill="url(#slab)" stroke="url(#glass)" stroke-width="2"/>
+    <path d="M-128-32h256" stroke="#3f737e"/>
+    <g fill="#79e6c5"><circle cx="-109" cy="-46" r="3.3"/><circle cx="-97" cy="-46" r="3.3" opacity=".64"/><circle cx="-85" cy="-46" r="3.3" opacity=".42"/></g>
+    <rect x="-105" y="-13" width="210" height="52" rx="10" fill="#f2f6fd"/>
+    <g stroke="#39627c" stroke-width="2.5"><circle cx="-82" cy="11" r="7"/><path d="M-77 16l6 6"/></g>
+    <text x="-58" y="22" font-size="27" font-weight="680" letter-spacing="-1.1" fill="#112a40">Miami</text>
+    <path d="M25 0v26" stroke="#139c83" stroke-width="2.5"/>
+  </g>
+  <g transform="translate(277 112) rotate(-6)" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 0l19 77 14-24 22 25 15-12-22-25 28-8Z" transform="translate(0 7)" fill="#bf624b" stroke="#0b1926" stroke-width="5"/>
+    <path d="M0 0l19 77 14-24 22 25 15-12-22-25 28-8Z" fill="#ff987f" stroke="#ffd1b1" stroke-width="2.2"/>
+    <path d="M-10-9l-11-9m26 4 3-14M-14 5l-13 5" stroke="#f98f79" stroke-width="3.5"/>
+  </g>
+</svg>

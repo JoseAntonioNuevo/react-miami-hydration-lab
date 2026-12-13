@@ -1,0 +1,10 @@
+{
+  "name": "react-miami-hydration-lab",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./dist" },
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "react-miami.josenuevo.dev", "custom_domain": true }
+  ]
+}
